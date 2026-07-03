@@ -1,0 +1,201 @@
+# Copyright (C) 2025 Av. Mustafa Samed Ünaldı
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Justice & Distinction 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: justice-distinction\n"
+
+#: 404.php
+msgid "Sayfa Bulunamadı"
+msgstr ""
+
+#: 404.php
+msgid "Aradığınız sayfa taşınmış, kaldırılmış veya hiç var olmamış olabilir."
+msgstr ""
+
+#: 404.php
+msgid "ANASAYFAYA DÖN"
+msgstr ""
+
+#: 404.php
+msgid "İLETİŞİME GEÇ"
+msgstr ""
+
+#: archive.php
+msgid "İçerik bulunamadı"
+msgstr ""
+
+#: archive.php
+msgid "Bu kategoride henüz yazı bulunmamaktadır."
+msgstr ""
+
+#: front-page.php
+msgid "TÜRKİYE BAROLAR BİRLİĞİ"
+msgstr ""
+
+#: front-page.php
+msgid "KAYSERİ BAROSU"
+msgstr ""
+
+#: front-page.php
+msgid "ULUSLARARASI HUKUKÇULAR BİRLİĞİ"
+msgstr ""
+
+#: front-page.php
+msgid "ARABULUCULUK DAİRESİ"
+msgstr ""
+
+#: front-page.php
+msgid "KVKK UYUMLULUK"
+msgstr ""
+
+#: header.php
+msgid "TR/EN"
+msgstr ""
+
+#: header.php
+msgid "Randevu Al"
+msgstr ""
+
+#: home.php
+msgid "Hukuki Makaleler"
+msgstr ""
+
+#: home.php
+msgid "Henüz içerik bulunmuyor"
+msgstr ""
+
+#: home.php
+msgid "Yazılar yayınlandığında burada görünecektir."
+msgstr ""
+
+#: search.php
+msgid "Sonuç bulunamadı"
+msgstr ""
+
+#: search.php
+msgid "Aramanızla eşleşen içerik bulunamadı. Lütfen farklı anahtar kelimeler deneyin."
+msgstr ""
+
+#: footer.php
+msgid "HIZLI BAĞLANTILAR"
+msgstr ""
+
+#: footer.php
+msgid "ÇALIŞMA ALANLARI"
+msgstr ""
+
+#: footer.php
+msgid "BÜLTEN"
+msgstr ""
+
+#: footer.php
+msgid "Hukuki güncellemelerden haberdar olun."
+msgstr ""
+
+#: footer.php
+msgid "Tüm Hakları Saklıdır."
+msgstr ""
+
+#: template-parts/hero-home.php
+msgid "ÜCRETSİZ DANIŞMANLIK"
+msgstr ""
+
+#: template-parts/hero-home.php
+msgid "KURUMSAL PROFİL"
+msgstr ""
+
+#: template-parts/services-grid.php
+msgid "HİZMETLERİMİZ"
+msgstr ""
+
+#: template-parts/services-grid.php
+msgid "Kapsamlı Hukuki Çözümler"
+msgstr ""
+
+#: template-parts/services-grid.php
+msgid "Ceza Hukuku"
+msgstr ""
+
+#: template-parts/services-grid.php
+msgid "Aile Hukuku"
+msgstr ""
+
+#: template-parts/services-grid.php
+msgid "Ticaret Hukuku"
+msgstr ""
+
+#: template-parts/services-grid.php
+msgid "Gayrimenkul"
+msgstr ""
+
+#: template-parts/services-grid.php
+msgid "DETAYLI BİLGİ"
+msgstr ""
+
+#: template-parts/stats-section.php
+msgid "YIL TECRÜBE"
+msgstr ""
+
+#: template-parts/stats-section.php
+msgid "BAŞARILI DAVA"
+msgstr ""
+
+#: template-parts/stats-section.php
+msgid "KURUMSAL MÜŞTERİ"
+msgstr ""
+
+#: template-parts/stats-section.php
+msgid "HUKUKİ DESTEK"
+msgstr ""
+
+#: template-parts/about-philosophy.php
+msgid "VİZYONUMUZ"
+msgstr ""
+
+#: template-parts/about-philosophy.php
+msgid "EKİBİMİZİ TANIYIN"
+msgstr ""
+
+#: template-parts/blog-preview.php
+msgid "GÜNCEL HUKUK"
+msgstr ""
+
+#: template-parts/blog-preview.php
+msgid "Hukuki Makaleler & Haberler"
+msgstr ""
+
+#: template-parts/blog-preview.php
+msgid "TÜMÜNÜ GÖR"
+msgstr ""
+
+#: template-parts/floating-actions.php
+msgid "Hızlı WhatsApp"
+msgstr ""
+
+#: template-parts/floating-actions.php
+msgid "Telefon"
+msgstr ""
+
+#: inc/template-tags.php
+msgid "Anasayfa"
+msgstr ""
+
+#: inc/template-tags.php
+msgid "Kurumsal"
+msgstr ""
+
+#: inc/template-tags.php
+msgid "Çalışma Alanlarımız"
+msgstr ""
+
+#: inc/template-tags.php
+msgid "İletişim"
+msgstr ""
