@@ -1,0 +1,927 @@
+# English translations for Justice & Distinction
+# Copyright (C) 2025
+msgid ""
+msgstr ""
+"Project-Id-Version: Justice & Distinction 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: 2025-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: English\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: justice-distinction\n"
+msgid "\"Adalet, kutup yıldızı gibi yerinde durur ve geri kalan her şey onun etrafında döner.\""
+msgstr "\"Justice stands still like the North Star, and everything else revolves around it.\""
+
+msgid "+90 5XX XXX XX XX"
+msgstr "+90 5XX XXX XX XX"
+
+msgid "12 Ekim 2024, Pazartesi"
+msgstr "October 12, 2024, Monday"
+
+msgid "1850"
+msgstr "1850"
+
+msgid "1905"
+msgstr "1905"
+
+msgid "2010"
+msgstr "2010"
+
+msgid "2020"
+msgstr "2020"
+
+msgid "About Page Portrait"
+msgstr "About Page Portrait"
+
+msgid "About Section"
+msgstr "About Section"
+
+msgid "About Section Image"
+msgstr "About Section Image"
+
+msgid "Acil durumlar ve ceza yargılaması süreçleri hakkında uzman görüşü."
+msgstr "Expert opinion on emergencies and criminal proceedings."
+
+msgid "AD SOYAD"
+msgstr "FULL NAME"
+
+msgid "Adalet Mahallesi, Hukuk Plaza"
+msgstr "Adalet District, Law Plaza"
+
+msgid "ADINIZ SOYADINIZ"
+msgstr "YOUR FULL NAME"
+
+msgid "Adınız"
+msgstr "First Name"
+
+msgid "Adınız Soyadınız"
+msgstr "Your Full Name"
+
+msgid "Ahmet Kerem"
+msgstr "Ahmet Kerem"
+
+msgid "ahmet@example.com"
+msgstr "john@example.com"
+
+msgid "Aile Hukuku"
+msgstr "Family Law"
+
+msgid "Aile ve Boşanma Hukuku"
+msgstr "Family and Divorce Law"
+
+msgid "Alacak tahsili, icra takibi, ihtiyati haciz kararları ve şirketlerin borç yapılandırma süreçleri yönetimi."
+msgstr "Debt collection, enforcement proceedings, provisional seizure decisions and corporate debt restructuring management."
+
+msgid "Alanında tecrübeli avukatlar ile doğrudan iletişim kurarsınız."
+msgstr "You communicate directly with experienced lawyers in their fields."
+
+msgid "Anasayfa"
+msgstr "Home"
+
+msgid "ANASAYFAYA DÖN"
+msgstr "BACK TO HOME"
+
+msgid "Ankara, Türkiye"
+msgstr "Ankara, Turkey"
+
+msgid "Arabulucu"
+msgstr "Mediator"
+
+msgid "Arabuluculuk"
+msgstr "Mediation"
+
+msgid "ARABULUCULUK DAİRESİ"
+msgstr "MEDIATION OFFICE"
+
+msgid "Arabuluculuk Eğitimi"
+msgstr "Mediation Training"
+
+msgid "Aradığınız sayfa taşınmış, kaldırılmış veya hiç var olmamış olabilir."
+msgstr "The page you are looking for may have been moved, deleted, or never existed."
+
+msgid "Av. Mustafa Samed Ünaldı Hukuk Bürosu"
+msgstr "Av. Mustafa Samed Ünaldı Law Office"
+
+msgid "Avukat"
+msgstr "Attorney at Law"
+
+msgid "Avukat Mustafa Samed Ünaldı, modern hukuk dünyasının karmaşık yapısında müvekkillerine stratejik ve çözüm odaklı danışmanlık sunmaktadır. Kariyeri boyunca adaletin tecellisi ve müvekkil haklarının korunması prensibiyle hareket etmiştir."
+msgstr "Attorney Mustafa Samed Ünaldı provides strategic and solution-oriented consultancy to his clients in the complex structure of the modern legal world. Throughout his career, he has acted with the principle of justice and protection of client rights."
+
+msgid "Ayşe Zeynep"
+msgstr "Ayse Zeynep"
+
+msgid "Ağır Ceza"
+msgstr "Heavy Penal"
+
+msgid "BAŞARILI DAVA"
+msgstr "SUCCESSFUL CASES"
+
+msgid "Başarı Odaklı Strateji"
+msgstr "Success-Focused Strategy"
+
+msgid "Bilgileriniz"
+msgstr "Your Information"
+
+msgid "Bilirkişi"
+msgstr "Expert Witness"
+
+msgid "Bilişim ve Teknoloji Hukuku"
+msgstr "IT and Technology Law"
+
+msgid "Bize Ulaşın"
+msgstr "Contact Us"
+
+msgid "Bizi Sosyal Medyada Takip Edin"
+msgstr "Follow Us on Social Media"
+
+msgid "Boşanma, velayet ve mal paylaşımı süreçlerinde hassas danışmanlık."
+msgstr "Sensitive consultancy in divorce, custody and property division processes."
+
+msgid "Boşanma, velayet ve miras hukuku kapsamındaki uyuşmazlıklar."
+msgstr "Disputes within the scope of divorce, custody and inheritance law."
+
+msgid "Boşanma, velayet, nafaka, mal rejimi tasfiyesi ve soybağı davalarında gizlilik esasına dayalı profesyonel süreç yönetimi."
+msgstr "Professional process management based on confidentiality in divorce, custody, alimony, property regime liquidation and paternity cases."
+
+msgid "Bu kategoride henüz yazı bulunmamaktadır."
+msgstr "No posts found in this category yet."
+
+msgid "BÜLTEN"
+msgstr "NEWSLETTER"
+
+msgid "Bütüncül Hizmet"
+msgstr "Comprehensive Service"
+
+msgid "Ceza Hukuku"
+msgstr "Criminal Law"
+
+msgid "Ceza Hukuku Ön Görüşme"
+msgstr "Criminal Law Preliminary Consultation"
+
+msgid "Ceza hukukundan aile hukukuna, ticaret hukukundan gayrimenkule kadar geniş yelpazede uzmanlık."
+msgstr "Expertise across a wide spectrum from criminal law to family law, commercial law to real estate."
+
+msgid "Cmt"
+msgstr "Sat"
+
+msgid "Cum"
+msgstr "Fri"
+
+msgid "Cumartesi"
+msgstr "Saturday"
+
+msgid "Cumhuriyet Savcısı"
+msgstr "Public Prosecutor"
+
+msgid "DANIŞMANLIK TÜRÜ"
+msgstr "CONSULTATION TYPE"
+
+msgid "Danışmanlık Formu"
+msgstr "Consultation Form"
+
+msgid "Danışmanlık Randevusu"
+msgstr "Consultation Appointment"
+
+msgid "Dava Takibi"
+msgstr "Case Tracking"
+
+msgid "Dava ve Temsil"
+msgstr "Case and Representation"
+
+msgid "Deneyim ve Güven"
+msgstr "Experience & Trust"
+
+msgid "Deneyimli avukatlar"
+msgstr "Experienced lawyers"
+
+msgid "DETAYLI BİLGİ"
+msgstr "LEARN MORE"
+
+msgid "Detaylı Bilgi"
+msgstr "Learn More"
+
+msgid "Değerlerimiz"
+msgstr "Our Values"
+
+msgid "Dijitalleşen dünyada modern hukuk pratiklerine öncülük ederek, Türkiye'nin en prestijli ve güvenilir butik hukuk ofislerinden biri olma konumumuzu sürdürmek."
+msgstr "To maintain our position as one of Turkey's most prestigious and reliable boutique law firms by pioneering modern legal practices in the digitalizing world."
+
+msgid "Disiplinler arası yaklaşımı ve analitik düşünce yapısıyla, özellikle Ticaret Hukuku ve Gayrimenkul Hukuku alanlarında derinlemesine uzmanlık geliştirmiştir. Her davayı bir strateji mimarisi olarak gören Ünaldı, akademik birikimini pratik saha tecrübesiyle harmanlamaktadır."
+msgstr "With his interdisciplinary approach and analytical mindset, he has developed in-depth expertise especially in Commercial Law and Real Estate Law. Viewing each case as a strategy architecture, Ünaldı combines academic knowledge with practical field experience."
+
+msgid "Diğer"
+msgstr "Other"
+
+msgid "Diğer Hukuki Hizmetler"
+msgstr "Other Legal Services"
+
+msgid "Doç. Dr."
+msgstr "Assoc. Prof."
+
+msgid "E-Posta"
+msgstr "Email"
+
+msgid "E-posta"
+msgstr "Email"
+
+msgid "E-Posta Adresiniz"
+msgstr "Your Email Address"
+
+msgid "E-posta Adresiniz"
+msgstr "Email Address"
+
+msgid "E-POSTA ADRESİ"
+msgstr "EMAIL ADDRESS"
+
+msgid "E-POSTA ADRESİNİZ"
+msgstr "YOUR EMAIL ADDRESS"
+
+msgid "Ekibimiz"
+msgstr "Our Team"
+
+msgid "Ekim 2024"
+msgstr "October 2024"
+
+msgid "EKİBİMİZİ TANIYIN"
+msgstr "MEET OUR TEAM"
+
+msgid "En güncel içtihatlar ve teknolojik altyapı ile hızlı sonuç odaklı çalışma."
+msgstr "Result-oriented work with the latest jurisprudence and technological infrastructure."
+
+msgid "Eğitim ve Deneyim"
+msgstr "Education and Experience"
+
+msgid "Fikri Mülkiyet Hukuku"
+msgstr "Intellectual Property Law"
+
+msgid "Footer Description"
+msgstr "Footer Description"
+
+msgid "Footer Settings"
+msgstr "Footer Settings"
+
+msgid "Gallery Image %d"
+msgstr "Gallery Image %d"
+
+msgid "Gallery Images"
+msgstr "Gallery Images"
+
+msgid "Gayrimenkul"
+msgstr "Real Estate"
+
+msgid "Gayrimenkul Hukuku"
+msgstr "Real Estate Law"
+
+msgid "Geleceğinizi Güvenle İnşa Edin."
+msgstr "Build Your Future with Confidence."
+
+msgid "Genel hukuki konular, dava süreçleri ve stratejik danışmanlık."
+msgstr "General legal matters, case processes and strategic consultancy."
+
+msgid "GERİ"
+msgstr "BACK"
+
+msgid "Gizlilik Garantisi"
+msgstr "Privacy Guarantee"
+
+msgid "Gizlilik Politikası"
+msgstr "Privacy Policy"
+
+msgid "Gönder"
+msgstr "Send"
+
+msgid "Gönderildi"
+msgstr "Sent"
+
+msgid "Gönderiliyor..."
+msgstr "Sending..."
+
+msgid "GÜNCEL HUKUK"
+msgstr "LEGAL UPDATES"
+
+msgid "GÜVENLİ VERİ"
+msgstr "SECURE DATA"
+
+msgid "Hassasiyet"
+msgstr "Precision"
+
+msgid "Hemen Danışmanlık Alın"
+msgstr "Get Consultation Now"
+
+msgid "Hemen Randevu Al"
+msgstr "Book Now"
+
+msgid "Henüz içerik bulunmuyor"
+msgstr "No content yet"
+
+msgid "Her davayı kazanma azmiyle hareket ediyor, müvekkillerimizin haklarını sonuna kadar savunuyoruz."
+msgstr "We act with the determination to win every case and defend our clients' rights to the fullest."
+
+msgid "Her yıl binlerce kişiye hukuki danışmanlık sağlıyor, adalete erişimi kolaylaştırıyoruz."
+msgstr "We provide legal consultation to thousands of people each year, facilitating access to justice."
+
+msgid "Hero Background Image"
+msgstr "Hero Background Image"
+
+msgid "Hero Description"
+msgstr "Hero Description"
+
+msgid "Hero Section"
+msgstr "Hero Section"
+
+msgid "Hero Tagline"
+msgstr "Hero Tagline"
+
+msgid "Hero Title"
+msgstr "Hero Title"
+
+msgid "HIZLI BAĞLANTILAR"
+msgstr "QUICK LINKS"
+
+msgid "Hizmet Seçimi"
+msgstr "Service Selection"
+
+msgid "Hizmet Türünü Belirleyin"
+msgstr "Select Service Type"
+
+msgid "Hizmet türünü seçiniz"
+msgstr "Select service type"
+
+msgid "Hizmetler"
+msgstr "Services"
+
+msgid "HUKUKİ MÜKEMMELİYET"
+msgstr "LEGAL EXCELLENCE"
+
+msgid "HİZMETLERİMİZ"
+msgstr "OUR SERVICES"
+
+msgid "Hukuk büromuz, müvekkillerine yalnızca yasal temsil sağlamakla kalmaz, aynı zamanda stratejik bir çözüm ortağı olarak hareket eder. Her davanın kendine has dinamiklerini anlayarak, butik ve özenli bir hizmet anlayışını benimsiyoruz."
+msgstr "Our law firm not only provides legal representation to our clients but also acts as a strategic solution partner. Understanding the unique dynamics of each case, we adopt a boutique and meticulous service approach."
+
+msgid "Hukuk Lisansı"
+msgstr "Bachelor of Laws"
+
+msgid "Hukuki Danışmanlık"
+msgstr "Legal Consultation"
+
+msgid "Hukuki danışmanlık hizmeti"
+msgstr "Legal consultation service"
+
+msgid "Hukuki Danışmanlık Talebi"
+msgstr "Legal Consultation Request"
+
+msgid "Hukuki güncellemelerden haberdar olun."
+msgstr "Stay informed with legal updates."
+
+msgid "Hukuki İngilizce"
+msgstr "Legal English"
+
+msgid "Hukuki Makaleler"
+msgstr "Legal Articles"
+
+msgid "Hukuki Makaleler & Haberler"
+msgstr "Legal Articles & News"
+
+msgid "Hukuki meselenizi kısaca özetleyin..."
+msgstr "Briefly summarize your legal matter..."
+
+msgid "Hukuki Sorunlarınız İçin"
+msgstr "For Your Legal Issues"
+
+msgid "Hukuki Sorunlarınız İçin Profesyonel Çözümler"
+msgstr "Professional Solutions for Your Legal Issues"
+
+msgid "HUKUKİ DANIŞMANLIK"
+msgstr "LEGAL CONSULTANCY"
+
+msgid "Hukukta"
+msgstr "In Law"
+
+msgid "Hukukun her alanında dinamik ve güvenilir çözümler üreten butik bir hukuk bürosu."
+msgstr "A boutique law firm producing dynamic and reliable solutions in every field of law."
+
+msgid "Hukukun her alanında uzmanlaşmış kadromuzla, bireysel ve kurumsal müvekkillerimize uluslararası standartlarda profesyonel danışmanlık ve dava takibi hizmeti sunuyoruz."
+msgstr "With our team specialized in every field of law, we offer professional consultancy and litigation services at international standards to individual and corporate clients."
+
+msgid "Hukukun üstünlüğünü her koşulda savunarak, müvekkillerimizin haklarını uluslararası standartlarda korumak ve güvene dayalı uzun vadeli çözüm ortaklıkları kurmaktık."
+msgstr "To protect our clients' rights at international standards by defending the rule of law under all circumstances and to establish long-term solution partnerships based on trust."
+
+msgid "Hızlı ve Güvenilir"
+msgstr "Fast & Reliable"
+
+msgid "Hızlı WhatsApp"
+msgstr "Quick WhatsApp"
+
+msgid "Instagram"
+msgstr "Instagram"
+
+msgid "İcra Hukuku"
+msgstr "Enforcement Law"
+
+msgid "İcra ve İflas Hukuku"
+msgstr "Enforcement and Bankruptcy Law"
+
+msgid "İdare Hukuku"
+msgstr "Administrative Law"
+
+msgid "İdare ve Vergi Hukuku"
+msgstr "Administrative and Tax Law"
+
+msgid "İdari işlemlerin iptali, tam yargı davaları, vergi uyuşmazlıkları ve kamu ihale süreçleri danışmanlığı."
+msgstr "Annulment of administrative actions, full remedy lawsuits, tax disputes and public tender process consultancy."
+
+msgid "İLERLE"
+msgstr "PROCEED"
+
+msgid "İletişim"
+msgstr "Contact"
+
+msgid "İletişime Geç"
+msgstr "Contact Us"
+
+msgid "İLETİŞİME GEÇ"
+msgstr "CONTACT US"
+
+msgid "İlgili Alan"
+msgstr "Subject Area"
+
+msgid "Kayseri Barosu"
+msgstr "Kayseri Bar Association"
+
+msgid "KAYSERİ BAROSU"
+msgstr "ISTANBUL BAR ASSOCIATION"
+
+msgid "İstanbul Üniversitesi Hukuk Fakültesi"
+msgstr "Kayseri University Faculty of Law"
+
+msgid "İçerik bulunamadı"
+msgstr "Content not found"
+
+msgid "İş Hukuku"
+msgstr "Labor Law"
+
+msgid "İş ve Sosyal Güvenlik Hukuku"
+msgstr "Labor and Social Security Law"
+
+msgid "İşçi ve işveren haklarının korunması, iş sözleşmeleri, kıdem ve ihbar tazminatı ile işe iade davaları takibi."
+msgstr "Protection of employee and employer rights, employment contracts, severance and notice pay, and reinstatement lawsuits."
+
+msgid "Kapsamlı Hukuki Çözümler"
+msgstr "Comprehensive Legal Solutions"
+
+msgid "Kararlılık"
+msgstr "Determination"
+
+msgid "Kariyer Yolculuğu"
+msgstr "Career Journey"
+
+msgid "Karmaşık hukuki süreçlerde, tecrübe ve titizlikle yanınızdayız."
+msgstr "We are with you in complex legal processes with experience and meticulousness."
+
+msgid "Karmaşık hukuki süreçlerde, tecrübe ve titizlikle yanınızdayız. Modern dünyanın gerektirdiği çeviklikle, geleneksel güveni birleştiriyoruz."
+msgstr "We are with you in complex legal processes with experience and meticulousness. We combine traditional trust with the agility required by the modern world."
+
+msgid "Kat: 12 No: 45, Çankaya"
+msgstr "Floor: 12 No: 45, Cankaya"
+
+msgid "Kişisel Bilgiler"
+msgstr "Personal Information"
+
+msgid "Kişisel verileriniz KVKK kapsamında gizlilik prensibiyle işlenir."
+msgstr "Your personal data is processed with the principle of confidentiality within the scope of KVKK."
+
+msgid "KONU"
+msgstr "SUBJECT"
+
+msgid "KONU ÖZETİ (OPSİYONEL)"
+msgstr "SUBJECT SUMMARY (OPTIONAL)"
+
+msgid "Konumu Google Haritalar'da Gör"
+msgstr "View Location on Google Maps"
+
+msgid "Kullanım Koşulları"
+msgstr "Terms of Use"
+
+msgid "Kurucu Avukat"
+msgstr "Founding Attorney"
+
+msgid "Kurumsal"
+msgstr "About"
+
+msgid "Kurumsal Hukuk ve Tahkim Departmanı"
+msgstr "Corporate Law and Arbitration Department"
+
+msgid "Kurumsal Kimlik"
+msgstr "Corporate Identity"
+
+msgid "KURUMSAL MÜŞTERİ"
+msgstr "CORPORATE CLIENTS"
+
+msgid "KURUMSAL PROFİL"
+msgstr "CORPORATE PROFILE"
+
+msgid "KVKK Aydınlatma Metni"
+msgstr "KVKK Privacy Policy"
+
+msgid "KVKK Aydınlatma Metni'ni okudum ve kabul ediyorum."
+msgstr "I have read and accept the Privacy Policy."
+
+msgid "KVKK UYUMLU"
+msgstr "KVKK COMPLIANT"
+
+msgid "KVKK uyumlu hizmet"
+msgstr "KVKK compliant service"
+
+msgid "KVKK UYUMLULUK"
+msgstr "KVKK COMPLIANCE"
+
+msgid "Kıdemli Avukat & Danışman"
+msgstr "Senior Attorney & Consultant"
+
+msgid "Levent Ofis"
+msgstr "Levent Office"
+
+msgid "Levent, Büyükdere Cd. No:199, Wyndham Grand Plaza Kat:14, 34394 Şişli/İstanbul"
+msgstr "Levent, Buyukdere St. No:199, Wyndham Grand Plaza Floor:14, 34394 Sisli/Kayseri"
+
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+msgid "Lütfen kısaca danışmak istediğiniz konuyu özetleyin..."
+msgstr "Please briefly summarize the subject you wish to consult about..."
+
+msgid "Mehmet Ali"
+msgstr "Mehmet Ali"
+
+msgid "Mehmet Yılmaz"
+msgstr "Mehmet Yılmaz"
+
+msgid "mehmet@ornek.com"
+msgstr "mehmet@example.com"
+
+msgid "MESAJI GÖNDER"
+msgstr "SEND MESSAGE"
+
+msgid "MESAJINIZ"
+msgstr "YOUR MESSAGE"
+
+msgid "Mesajınız / Hukuki Sorunuz"
+msgstr "Your Message / Legal Question"
+
+msgid "Miras Hukuku"
+msgstr "Inheritance Law"
+
+msgid "Misyonumuz"
+msgstr "Our Mission"
+
+msgid "Modern Metodlar"
+msgstr "Modern Methods"
+
+msgid "Mustafa Samed"
+msgstr "Mustafa Samed"
+
+msgid "Mustafa Samed Ünaldı: Modern Hukukun Güçlü Sesi"
+msgstr "Mustafa Samed Ünaldı: The Strong Voice of Modern Law"
+
+msgid "Müvekkillerimizin ihtiyaçlarına göre şekillenen geniş yelpazede hukuki hizmet sunuyoruz."
+msgstr "We offer a wide range of legal services shaped by our clients' needs."
+
+msgid "Ofis Adresi"
+msgstr "Office Address"
+
+msgid "Ofis Kültürü"
+msgstr "Office Culture"
+
+msgid "Ofisimiz"
+msgstr "Our Office"
+
+msgid "Ofiste Yüz Yüze Görüşme"
+msgstr "In-Office Face-to-Face Meeting"
+
+msgid "okudum ve kabul ediyorum."
+msgstr "I have read and accept."
+
+msgid "Onay"
+msgstr "Confirmation"
+
+msgid "Online Randevu"
+msgstr "Online Appointment"
+
+msgid "Online Randevu Al"
+msgstr "Book Online"
+
+msgid "Online Video Konferans"
+msgstr "Online Video Conference"
+
+msgid "Onur Derecesiyle Mezuniyet"
+msgstr "Graduation with Honors"
+
+msgid "Paz"
+msgstr "Sun"
+
+msgid "Pazar"
+msgstr "Sunday"
+
+msgid "Pazartesi - Cuma"
+msgstr "Monday - Friday"
+
+msgid "Per"
+msgstr "Thu"
+
+msgid "Profesyonel hukuki destek almak için size en uygun zamanı seçin. Danışmanlık görüşmeleri ofisimizde veya online olarak gerçekleştirilebilir."
+msgstr "Choose the most suitable time for you to receive professional legal support. Consultation meetings can be held at our office or online."
+
+msgid "Profesyonel hukuki destek için bizimle iletişime geçin."
+msgstr "Contact us for professional legal support."
+
+msgid "Profesyonel Kadro"
+msgstr "Professional Staff"
+
+msgid "Profesyonel Çözümler."
+msgstr "Professional Solutions."
+
+msgid "Pzt"
+msgstr "Mon"
+
+msgid "Randevu Al"
+msgstr "Book Appointment"
+
+msgid "Randevu ile"
+msgstr "By appointment"
+
+msgid "Randevu Notu (İsteğe Bağlı)"
+msgstr "Appointment Note (Optional)"
+
+msgid "Randevu talebiniz başarıyla alınmıştır. En kısa sürede sizinle iletişime geçeceğiz."
+msgstr "Your appointment request has been received. We will contact you as soon as possible."
+
+msgid "Randevu Tarihi"
+msgstr "Appointment Date"
+
+msgid "Randevunuz Alındı!"
+msgstr "Appointment Booked!"
+
+msgid "Randevunuz Oluşturuldu"
+msgstr "Your Appointment Has Been Created"
+
+msgid "Randevuyu Tamamla"
+msgstr "Complete Booking"
+
+msgid "RANDEVUYU TAMAMLA"
+msgstr "COMPLETE BOOKING"
+
+msgid "Saat Seçimi"
+msgstr "Time Selection"
+
+msgid "SAAT:"
+msgstr "TIME:"
+
+msgid "Sal"
+msgstr "Tue"
+
+msgid "Sayfa Bulunamadı"
+msgstr "Page Not Found"
+
+msgid "Sağlık Hukuku"
+msgstr "Health Law"
+
+msgid "Sertifikalar"
+msgstr "Certifications"
+
+msgid "Sertifikalar ve Üyelikler"
+msgstr "Certifications and Memberships"
+
+msgid "SEÇ"
+msgstr "SELECT"
+
+msgid "Size nasıl yardımcı olabilirim?"
+msgstr "How can I help you?"
+
+msgid "Sizlere en iyi hukuki hizmeti sunmak için buradayız. Detaylı danışmanlık almak için hemen bir randevu oluşturun."
+msgstr "We are here to provide you with the best legal service. Book an appointment now for detailed consultation."
+
+msgid "Sonuç bulunamadı"
+msgstr "No results found"
+
+msgid "Soruşturma ve kovuşturma aşamalarında profesyonel savunma stratejileri."
+msgstr "Professional defense strategies during investigation and prosecution stages."
+
+msgid "Soruşturma ve kovuşturma evrelerinde müşteki, mağdur, şüpheli veya sanık vekilliği ile kapsamlı savunma stratejileri."
+msgstr "Comprehensive defense strategies as complainant, victim, suspect or defendant representative during investigation and prosecution stages."
+
+msgid "Soyadınız"
+msgstr "Last Name"
+
+msgid "Sözleşmeler Hukuku"
+msgstr "Contract Law"
+
+msgid "Sürecin her aşamasında düzenli bilgilendirme ve dürüst geri bildirim."
+msgstr "Regular updates and honest feedback at every stage of the process."
+
+msgid "Sürekli mesleki gelişim ve yerel/uluslararası ağlar ile müvekkillerimize en güncel hukuki hizmeti sunuyoruz."
+msgstr "We offer our clients the most up-to-date legal services through continuous professional development and local/international networks."
+
+msgid "Tahkim Uzmanlığı"
+msgstr "Arbitration Expertise"
+
+msgid "TAKVİME EKLE"
+msgstr "ADD TO CALENDAR"
+
+msgid "Talebiniz başarıyla alındı. Randevu detayları ve onay bilgisi e-posta adresinize gönderilmiştir."
+msgstr "Your request has been received successfully. Appointment details and confirmation information have been sent to your email address."
+
+msgid "Tapu iptal tescil, müdahalenin men'i, kira sözleşmeleri ve kentsel dönüşüm süreçlerinde hukuki destek."
+msgstr "Legal support in title deed cancellation, injunction, lease agreements and urban transformation processes."
+
+msgid "Tapu iptal, tescil ve kentsel dönüşüm süreçlerinde hukuki destek."
+msgstr "Legal support in title deed cancellation, registration and urban transformation processes."
+
+msgid "Tarih Seçimi"
+msgstr "Date Selection"
+
+msgid "TARİH:"
+msgstr "DATE:"
+
+msgid "Telefon"
+msgstr "Phone"
+
+msgid "Telefon İle Danışmanlık"
+msgstr "Phone Consultation"
+
+msgid "Telefon Numaranız"
+msgstr "Your Phone Number"
+
+msgid "TELEFON NUMARASI"
+msgstr "PHONE NUMBER"
+
+msgid "Ticaret Hukuku"
+msgstr "Commercial Law"
+
+msgid "Ticaret ve Şirketler Hukuku"
+msgstr "Commercial and Corporate Law"
+
+msgid "Ticari sözleşmeler, şirket kuruluşu ve kurumsal danışmanlık."
+msgstr "Commercial contracts, company incorporation and corporate consultancy."
+
+msgid "Ticari ve Bireysel Hukuki Danışmanlık"
+msgstr "Commercial and Individual Legal Consultancy"
+
+msgid "TR/EN"
+msgstr "TR/EN"
+
+msgid "Tüketici Hakem Heyeti ve mahkemelerindeki uyuşmazlıklar, ayıplı mal ve hizmet davaları süreç yönetimi."
+msgstr "Disputes before Consumer Arbitration Committee and courts, defective goods and services case management."
+
+msgid "Tüketici Hukuku"
+msgstr "Consumer Law"
+
+msgid "Tüm Hakları Saklıdır."
+msgstr "All Rights Reserved."
+
+msgid "TÜMÜNÜ GÖR"
+msgstr "VIEW ALL"
+
+msgid "TÜR:"
+msgstr "TYPE:"
+
+msgid "TÜRKİYE BAROLAR BİRLİĞİ"
+msgstr "TURKISH BAR ASSOCIATION"
+
+msgid "ULUSLARARASI HUKUKÇULAR BİRLİĞİ"
+msgstr "INTERNATIONAL UNION OF LAWYERS"
+
+msgid "Uluslararası Barolar Birliği"
+msgstr "International Bar Association"
+
+msgid "Uluslararası ve yerel her türlü ticari sözleşmenin hazırlanması, incelenmesi ve risk analizlerinin yapılması."
+msgstr "Preparation, review and risk analysis of all types of international and domestic commercial contracts."
+
+msgid "Uygun bir tarih seçiniz"
+msgstr "Select a suitable date"
+
+msgid "UZMAN GÖRÜŞÜ"
+msgstr "EXPERT OPINION"
+
+msgid "Uzman Kadro"
+msgstr "Expert Team"
+
+msgid "Uzmanlık Alanlarımız"
+msgstr "Our Areas of Expertise"
+
+msgid "Vasiyetname hazırlama, miras paylaşımı, tenkis davaları ve ortaklığın giderilmesi süreçlerinde hukuki rehberlik."
+msgstr "Legal guidance in will preparation, inheritance distribution, reduction lawsuits and partition proceedings."
+
+msgid "Veri Koruma Sertifikası"
+msgstr "Data Protection Certificate"
+
+msgid "Vizyon & Misyon"
+msgstr "Vision & Mission"
+
+msgid "Vizyonumuz"
+msgstr "Our Vision"
+
+msgid "VİZYONUMUZ"
+msgstr "OUR VISION"
+
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+msgid "X / Twitter"
+msgstr "X / Twitter"
+
+msgid "Yasal Staj"
+msgstr "Legal Internship"
+
+msgid "Yazılar yayınlandığında burada görünecektir."
+msgstr "Posts will appear here when published."
+
+msgid "Yeni Randevu Al"
+msgstr "Book New Appointment"
+
+msgid "YIL TECRÜBE"
+msgstr "YEARS EXPERIENCE"
+
+msgid "Zaman Dilimi"
+msgstr "Time Slot"
+
+msgid "ÇALIŞMA ALANLARI"
+msgstr "PRACTICE AREAS"
+
+msgid "Çalışma Alanları"
+msgstr "Practice Areas"
+
+msgid "Çalışma Alanlarımız"
+msgstr "Our Services"
+
+msgid "Çalışma Saatleri"
+msgstr "Working Hours"
+
+msgid "Çar"
+msgstr "Wed"
+
+msgid "Çözümde"
+msgstr "In Resolution"
+
+msgid "Önde Gelen Bir Hukuk Ofisi - Kayseri Barosu"
+msgstr "A Leading Law Firm - Kayseri Bar Association"
+
+msgid "Örn: Ahmet Yılmaz"
+msgstr "e.g. John Doe"
+
+msgid "ÜCRETSİZ DANIŞMANLIK"
+msgstr "FREE CONSULTATION"
+
+msgid "Şeffaf İletişim"
+msgstr "Transparent Communication"
+
+msgid "Şirket Danışmanlığı"
+msgstr "Corporate Counseling"
+
+msgid "Şirket ve Sözleşme"
+msgstr "Corporate and Contract"
+
+msgid "Şirketler Hukuku"
+msgstr "Corporate Law"
+
+msgid "Şirketler hukuku, birleşme ve devralmalar, ticari sözleşmeler ve kurumsal yönetim danışmanlığı hizmetleri."
+msgstr "Corporate law, mergers and acquisitions, commercial contracts and corporate governance consultancy services."
+
+msgid "Şirketler hukuku, sözleşmeler ve ticari uyuşmazlıkların yönetimi."
+msgstr "Management of corporate law, contracts and commercial disputes."
+
+msgid "Aradığınız çalışma alanı bulunamadı."
+msgstr "The practice area you were looking for was not found."
+
+msgid "AYM / AİHM Başvuru"
+msgstr "AYM / ECHR Application"
+
+msgid "Boşanma ve Nafaka"
+msgstr "Divorce and Alimony"
+
+msgid "Ceza ve Dolandırıcılık"
+msgstr "Criminal and Fraud"
+
+msgid "İcra, Borç ve İflas"
+msgstr "Enforcement, Debt and Bankruptcy"
+
+msgid "İşçi Alacak Davaları"
+msgstr "Employee Receivable Cases"
+
+msgid "Kira ve Sözleşme"
+msgstr "Rental and Contracts"
+
+msgid "Miras ve İzale-i Şuyu"
+msgstr "Inheritance and Partition"
+
+msgid "Sıkça Sorulan Sorular"
+msgstr "Frequently Asked Questions"
+
+msgid "Tazminat Davaları"
+msgstr "Compensation Cases"

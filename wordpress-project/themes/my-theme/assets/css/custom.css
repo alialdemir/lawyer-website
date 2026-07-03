@@ -1,0 +1,178 @@
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    vertical-align: middle;
+}
+.glass-nav,
+.glass-effect {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+.text-glow {
+    text-shadow: 0 0 20px rgba(200, 169, 106, 0.3);
+}
+.transition-slow {
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.transition-cubic {
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.premium-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.premium-card:hover {
+    border-color: #735b24;
+    box-shadow: 0 20px 40px -15px rgba(115, 91, 36, 0.08);
+    transform: translateY(-4px);
+}
+.premium-card-hover:hover {
+    border-color: #735b24;
+    box-shadow: 0 10px 30px -15px rgba(115, 91, 36, 0.1);
+}
+.timeline-line {
+    background: linear-gradient(to bottom, transparent, #c6c6cd 15%, #c6c6cd 85%, transparent);
+}
+.step-transition {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.time-slot:hover:not(.disabled) {
+    border-color: #735b24;
+    color: #735b24;
+}
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-bottom: 2px solid #735b24 !important;
+    box-shadow: none !important;
+}
+input:focus ~ label,
+input:not(:placeholder-shown) ~ label {
+    transform: translateY(-1.5rem) scale(0.85);
+    color: #735b24;
+}
+
+/* WordPress Nav Menu Compatibility */
+.primary-menu a {
+    text-decoration: none;
+    white-space: nowrap;
+}
+.primary-menu {
+    white-space: nowrap;
+}
+.primary-menu li {
+    white-space: nowrap;
+}
+.primary-menu .current-menu-item a {
+    color: #735b24;
+    font-weight: 700;
+    border-bottom: 2px solid #735b24;
+    padding-bottom: 0.25rem;
+}
+.primary-menu a:hover {
+    color: #735b24;
+}
+.footer-menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.footer-menu a {
+    color: #45464d;
+    transition: color 0.3s;
+}
+.footer-menu a:hover {
+    color: #735b24;
+}
+.widget_nav_menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.widget_nav_menu ul li a {
+    color: #45464d;
+    transition: color 0.3s;
+    font-family: Inter;
+    font-size: 16px;
+    line-height: 1.6;
+}
+.widget_nav_menu ul li a:hover {
+    color: #735b24;
+}
+.wp-block-image figcaption {
+    font-family: Inter;
+    font-size: 14px;
+    color: #45464d;
+}
+.page-links {
+    font-family: Inter;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+}
+.comment-reply-title {
+    font-family: 'Playfair Display';
+    font-size: 24px;
+    font-weight: 600;
+}
+.comment-form input,
+.comment-form textarea {
+    border: 0;
+    border-bottom: 1px solid #c6c6cd;
+    padding: 12px 0;
+    background: transparent;
+    width: 100%;
+}
+.comment-form input:focus,
+.comment-form textarea:focus {
+    border-bottom-color: #735b24;
+}
+.comment-form .submit {
+    background: #000;
+    color: #fff;
+    padding: 16px 32px;
+    border: none;
+    font-family: Inter;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.comment-form .submit:hover {
+    background: #735b24;
+}
+
+/* Polylang Language Switcher */
+#polylang-switcher ul {
+    display: flex !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 8px;
+    align-items: center;
+}
+#polylang-switcher li {
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1;
+    list-style: none !important;
+}
+#polylang-switcher a {
+    font-family: Inter;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #45464d;
+    transition: color 0.3s;
+}
+#polylang-switcher a:hover {
+    color: #735b24;
+}
